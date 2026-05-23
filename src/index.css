@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+
+@theme {
+  --font-sans: "Tajawal";
+
+  --color-primary: #F9AF42;
+  --color-secondary: #000000;
+  --color-backGroundColor: #FFF8EB;
+}
+
+/* Light Theme (Default) */
+:root {
+  --bg-primary: #FFF8EB;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+  --border-color: #E5E7EB;
+  --card-bg: #FFFFFF;
+  --header-bg: rgba(255, 248, 235, 1);
+  --sidebar-bg: #FFFFFF;
+  --modal-bg: #FFFFFF;
+  --input-bg: #FFFFFF;
+  --table-row-hover: #F9FAFB;
+}
+
+/* Animations for modal */
+ @keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+
+
